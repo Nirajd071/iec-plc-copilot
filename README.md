@@ -1,8 +1,8 @@
 <div align="center">
 
-# 🤖 IEC 61131-3 Agentic PLC Code Generation System
+# 🤖 iec-plc-copilot
 
-**Multi-Agent AI Orchestration for Automated PLC Code Synthesis, Validation, Simulation, and Self-Healing Monitoring**
+**IEC 61131-3 Multi-Agent PLC Code Generation, SIL Validation, Simulation & Self-Healing Platform**
 
 [![Python](https://img.shields.io/badge/Python-3.11-3776AB?style=for-the-badge&logo=python&logoColor=white)](pyproject.toml)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.104-009688?style=for-the-badge&logo=fastapi&logoColor=white)](main.py)
@@ -110,8 +110,8 @@ flowchart LR
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/Nirajd071/PLC.git
-cd PLC
+git clone https://github.com/Nirajd071/iec-plc-copilot.git
+cd iec-plc-copilot
 
 # 2. Create and activate a Python 3.11 virtual environment
 python3.11 -m venv .venv
@@ -262,7 +262,7 @@ GitHub Actions workflows in [`.github/workflows/ci.yml`](.github/workflows/ci.ym
 <summary><b>🗂️ Expand Full Directory Tree</b></summary>
 
 ```text
-PLC/
+iec-plc-copilot/
 ├── .env.example                 # Environment variable template
 ├── .eslintrc.js                 # ESLint configuration
 ├── .github/
